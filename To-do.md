@@ -1,0 +1,2 @@
+- Filter valid G-code that GRBL doesn't recognize.
+- Option to decide whether an error stops the execution or just prints an error message.
