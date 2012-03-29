@@ -1,2 +1,2 @@
-- Filter valid G-code that GRBL doesn't recognize.
+- <del>Filter valid G-code that GRBL doesn't recognize.</del> 29/03/12
 - Option to decide whether an error stops the execution or just prints an error message.
