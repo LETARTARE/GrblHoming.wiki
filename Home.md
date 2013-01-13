@@ -1,6 +1,6 @@
 Welcome to the Grbl Controller wiki - Zapmaker edition
 
-IMPORTANT INFORMATION: github is no longer hosting my downloads. Please visit my web site to download the latest:
+IMPORTANT INFORMATION: github is no longer hosting binary downloads. Please visit my web site to download the latest:
 
 [Grbl Controller Downloads](http://zapmaker.org/projects/grbl-controller-3-0/grbl-controller-downloads/)
 
