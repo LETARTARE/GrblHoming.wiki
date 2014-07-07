@@ -1,1 +1,7 @@
-[An exemple with GCS-3.6.1-T4 with vizualisation 3D](http://www.usinages.com/test-stockage-images/images-letartare-t50612-15.html#p747907)
+# Exemples with GCS-3.6.1-T4 with vizualisation 3D.
+
+Using grbl-0.9f Uno328p
+
+[Control] (http://www.usinages.com/ressources/utilisation-sur-carte-arduino-uno-grbl-module/193404)
+
+[Simulate] (http://www.usinages.com/ressources/simulation-execution-sur-module/193405)
